@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="84" viewBox="0 0 520 84" role="img" aria-label="a poor cs student">
-  <g>
-    <animateTransform attributeName="transform" type="translate" dur="1.6s" repeatCount="indefinite"
-      values="0 0;0 0;-7 2;6 -2;-3 0;4 1;0 0;0 0;5 -1;-5 1;0 0" keyTimes="0;0.7;0.73;0.75;0.77;0.79;0.81;0.87;0.89;0.91;1"/>
-    <text x="260" y="54" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans TC', sans-serif" font-size="34" font-style="italic" font-weight="500" fill="#67e8f9" opacity="0">
-      <animate attributeName="opacity" dur="1.6s" repeatCount="indefinite"
-        values="0;0;0.8;0.8;0.6;0.7;0;0;0.75;0.75;0" keyTimes="0;0.7;0.73;0.75;0.77;0.79;0.81;0.87;0.89;0.91;1"/>
-      <animateTransform attributeName="transform" type="translate" dur="1.6s" repeatCount="indefinite"
-        values="0 0;0 0;5 0;5 0;3 0;4 0;0 0;0 0;5 0;5 0;0 0" keyTimes="0;0.7;0.73;0.75;0.77;0.79;0.81;0.87;0.89;0.91;1"/>
-      a poor cs student
-    </text>
-    <text x="260" y="54" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans TC', sans-serif" font-size="34" font-style="italic" font-weight="500" fill="#f9a8d4" opacity="0">
-      <animate attributeName="opacity" dur="1.6s" repeatCount="indefinite"
-        values="0;0;0.8;0.8;0.6;0.7;0;0;0.75;0.75;0" keyTimes="0;0.7;0.73;0.75;0.77;0.79;0.81;0.87;0.89;0.91;1"/>
-      <animateTransform attributeName="transform" type="translate" dur="1.6s" repeatCount="indefinite"
-        values="0 0;0 0;-5 0;-5 0;-3 0;-4 0;0 0;0 0;-5 0;-5 0;0 0" keyTimes="0;0.7;0.73;0.75;0.77;0.79;0.81;0.87;0.89;0.91;1"/>
-      a poor cs student
-    </text>
-    <text x="260" y="54" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans TC', sans-serif" font-size="34" font-style="italic" font-weight="500" fill="#c9d1d9"><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.00s" repeatCount="indefinite"/>a</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.09s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.18s" repeatCount="indefinite"/>p</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.27s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.36s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.45s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.54s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.63s" repeatCount="indefinite"/>c</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.72s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.81s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.90s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="0.99s" repeatCount="indefinite"/>t</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="1.08s" repeatCount="indefinite"/>u</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="1.17s" repeatCount="indefinite"/>d</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="1.26s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="1.35s" repeatCount="indefinite"/>n</tspan><tspan><animate attributeName="dy" values="0;-4;0" dur="1.9s" begin="1.44s" repeatCount="indefinite"/>t</tspan></text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="64" viewBox="0 0 480 64" role="img" aria-label="a poor cs student">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa3c7"/>
+      <stop offset=".4" stop-color="#8fb0bd"/>
+      <stop offset=".7" stop-color="#b39bb5"/>
+      <stop offset="1" stop-color="#9aa3c7"/>
+      <animate attributeName="x1" values="-1;0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <text x="240" y="42" text-anchor="middle"
+        font-family="'Segoe UI', 'Noto Sans TC', sans-serif"
+        font-size="32" font-style="italic" font-weight="500"
+        fill="url(#flow)"><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>a</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.11s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.22s" repeatCount="indefinite"/>p</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.33s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.44s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.55s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.66s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.77s" repeatCount="indefinite"/>c</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.88s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.99s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.21s" repeatCount="indefinite"/>t</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.32s" repeatCount="indefinite"/>u</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.43s" repeatCount="indefinite"/>d</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.54s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.65s" repeatCount="indefinite"/>n</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.76s" repeatCount="indefinite"/>t</tspan></text>
 </svg>
