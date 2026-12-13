@@ -1,16 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="64" viewBox="0 0 480 64" role="img" aria-label="a poor cs student">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44" role="img" aria-label="a poor cs student">
+  <title>a poor cs student</title>
   <defs>
-    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9aa3c7"/>
-      <stop offset=".4" stop-color="#8fb0bd"/>
-      <stop offset=".7" stop-color="#b39bb5"/>
-      <stop offset="1" stop-color="#9aa3c7"/>
-      <animate attributeName="x1" values="-1;0" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;1" dur="5s" repeatCount="indefinite"/>
-    </linearGradient>
+    <clipPath id="top"><rect x="0" y="0" width="420" height="20"/></clipPath>
+    <clipPath id="bottom"><rect x="0" y="24" width="420" height="20"/></clipPath>
   </defs>
-  <text x="240" y="42" text-anchor="middle"
-        font-family="'Segoe UI', 'Noto Sans TC', sans-serif"
-        font-size="32" font-style="italic" font-weight="500"
-        fill="url(#flow)"><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>a</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.11s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.22s" repeatCount="indefinite"/>p</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.33s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.44s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.55s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.66s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.77s" repeatCount="indefinite"/>c</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.88s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="0.99s" repeatCount="indefinite"/>&#160;</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.21s" repeatCount="indefinite"/>t</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.32s" repeatCount="indefinite"/>u</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.43s" repeatCount="indefinite"/>d</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.54s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.65s" repeatCount="indefinite"/>n</tspan><tspan><animate attributeName="dy" values="0;-3;0" dur="2.4s" begin="1.76s" repeatCount="indefinite"/>t</tspan></text>
+  <g text-anchor="middle">
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-style="italic">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.699;0.7;0.873;0.874;1"/>
+      <text x="210" y="28" fill="#1597a5" clip-path="url(#top)" opacity="0">a poor cs student
+        <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;0.55;0.55;0;0" keyTimes="0;0.899;0.9;0.92;0.93;1"/>
+        <animateTransform attributeName="transform" type="translate" dur="3.8s" repeatCount="indefinite" values="0 0;0 0;-6 -1;-6 -1;0 0;0 0" keyTimes="0;0.899;0.9;0.92;0.93;1"/>
+      </text>
+      <text x="210" y="28" fill="#c94f7c" clip-path="url(#bottom)" opacity="0">a poor cs student
+        <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;0.5;0.5;0;0" keyTimes="0;0.899;0.9;0.92;0.93;1"/>
+        <animateTransform attributeName="transform" type="translate" dur="3.8s" repeatCount="indefinite" values="0 0;0 0;6 1;6 1;0 0;0 0" keyTimes="0;0.899;0.9;0.92;0.93;1"/>
+      </text>
+      <text x="210" y="28" fill="#8b949e">a poor cs student
+        <animateTransform attributeName="transform" type="translate" dur="3.8s" repeatCount="indefinite" values="0 0;0 0;4 0;-3 0;0 0;0 0" keyTimes="0;0.874;0.88;0.9;0.93;1"/>
+      </text>
+    </g>
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-style="italic" letter-spacing="1.3">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.699;0.700;0.728;0.729;1"/>
+      <text x="196" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">4 p00r c5 5tud3nt</text>
+      <text x="224" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">4 p00r c5 5tud3nt</text>
+      <text x="204" y="28" fill="#8b949e">4 p00r c5 5tud3nt</text>
+    </g>
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-style="italic" letter-spacing="1.3">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.728;0.729;0.757;0.758;1"/>
+      <text x="221" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">a p▓▓r c░ 5t▒d3nt</text>
+      <text x="199" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">a p▓▓r c░ 5t▒d3nt</text>
+      <text x="217" y="28" fill="#8b949e">a p▓▓r c░ 5t▒d3nt</text>
+    </g>
+    <g opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-style="normal" letter-spacing="2.2">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.757;0.758;0.786;0.787;1"/>
+      <text x="193" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">� p00r �� stud�nt</text>
+      <text x="227" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">� p00r �� stud�nt</text>
+      <text x="201" y="28" fill="#8b949e">� p00r �� stud�nt</text>
+    </g>
+    <g opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-style="normal" letter-spacing="2.2">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.786;0.787;0.815;0.816;1"/>
+      <text x="223" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">a NaN cs undefined</text>
+      <text x="197" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">a NaN cs undefined</text>
+      <text x="218" y="28" fill="#8b949e">a NaN cs undefined</text>
+    </g>
+    <g opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-style="normal" letter-spacing="2.2">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.815;0.816;0.844;0.845;1"/>
+      <text x="200" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">null_ptr_student</text>
+      <text x="220" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">null_ptr_student</text>
+      <text x="205" y="28" fill="#8b949e">null_ptr_student</text>
+    </g>
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-style="italic" letter-spacing="1.3">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.844;0.845;0.873;0.874;1"/>
+      <text x="217" y="26" fill="#1597a5" clip-path="url(#top)" opacity="0.85">a̸ p̴o̷o̸r c̷s s̴t̷u̸d̴e̷n̸t</text>
+      <text x="203" y="30" fill="#c94f7c" clip-path="url(#bottom)" opacity="0.8">a̸ p̴o̷o̸r c̷s s̴t̷u̸d̴e̷n̸t</text>
+      <text x="214" y="28" fill="#8b949e">a̸ p̴o̷o̸r c̷s s̴t̷u̸d̴e̷n̸t</text>
+    </g>
+  </g>
 </svg>
