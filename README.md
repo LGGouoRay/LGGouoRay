@@ -1,5 +1,7 @@
 <h2 align="center"><em>"At least AI can't take my job if I don't have one."</em></h2>
 
+<p align="center"><em>a poor cs student</em></p>
+
 ---
 
 <h3 align="center">🛠️ Tech</h3>
@@ -16,5 +18,5 @@
 </div>
 
 <p align="center">
-    <img src="https://count.getloli.com/@LGGRayProfile?theme=shimeji&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile views" />
+  <img src="https://count.getloli.com/@LGGRayProfile?theme=shimeji&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile views" />
 </p>
