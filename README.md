@@ -1,6 +1,6 @@
 <h2 align="center"><em>"At least AI can't take my job if I don't have one."</em></h2>
 
-<p align="center"><em>a poor cs student</em></p>
+<p align="center"><img src="./assets/poor-cs-student.svg" alt="a poor cs student" width="440" /></p>
 
 ---
 
